@@ -13,7 +13,7 @@ JDKにJMHが含められた。
 
 [サンプルコード](https://github.com/NishimotoSatoshi/StudyJava12/blob/master/src/jp/co/opst/s029817/study/java12/jep/Jep325.java)
 
-switch式。現在は、"JEP 354: Switch Expressions (Preview)" に更新されている。
+switch式。現在は "JEP 354: Switch Expressions (Preview)" に更新されている。
 
 現在はプレビューなので、使用する時は、プレビューを有効にするスイッチをコンパイラに指定する必要がある。
 Eclipseの場合は、プロジェクト・プロパティのJavaコンパイラにある「プレビュー機能を有効にする」にチェックを入れればよい。
