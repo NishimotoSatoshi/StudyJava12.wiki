@@ -26,6 +26,8 @@ Eclipseの場合は、プロジェクト・プロパティのJavaコンパイラ
 
 ## 334: JVM Constants API
 
+Java11で追加されたDynamic Class-File Constantsについて、それを扱うためのAPIが追加された。
+
 ## 340: One AArch64 Port, Not Two
 
 ## 341: Default CDS Archives
