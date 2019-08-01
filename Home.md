@@ -5,3 +5,7 @@
 [Archived OpenJDK General-Availability Releases](https://jdk.java.net/archive/)
 
 学習には **12 GA (build 12+33) Windows** を使用。
+
+## JEP
+
+[[JEP]]
