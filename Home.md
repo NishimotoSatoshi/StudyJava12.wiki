@@ -1,5 +1,7 @@
-ここは、西本が Java12 を勉強するための場所です。
+ここは、西本が Java12 を学習するための場所です。
 
 ## JDK
 
 [Archived OpenJDK General-Availability Releases](https://jdk.java.net/archive/)
+
+学習には **12 GA (build 12+33) Windows** を使用。
