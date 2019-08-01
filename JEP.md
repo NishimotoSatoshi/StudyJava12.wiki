@@ -30,7 +30,7 @@ Java11で追加されたDynamic Class-File Constantsについて、それを扱�
 
 ## 340: One AArch64 Port, Not Two
 
-ARM64bit用のPortとして、ふたつのソースコードがあったので、ひとつにまとめたとのこと。
+ARM64bit用のPortとして、ふたつのソースコードがあったので、ひとつにまとめられた。
 
 ## 341: Default CDS Archives
 
