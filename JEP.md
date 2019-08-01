@@ -4,9 +4,13 @@
 
 ### 189: Shenandoah: A Low-Pause-Time Garbage Collector (Experimental)
 
+停止時間が短いガベージコレクターを実装。
+
 ### 230: Microbenchmark Suite
 
 ### 325: Switch Expressions (Preview)
+
+[Java13 JEP 354: Switch Expressions (Preview)](https://openjdk.java.net/jeps/354) に更新された。
 
 ### 334: JVM Constants API
 
