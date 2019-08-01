@@ -2,7 +2,8 @@
 
 ## 189: Shenandoah: A Low-Pause-Time Garbage Collector (Experimental)
 
-「2GBでも200GBでも停止時間が変わらない」というのが売りの、停止時間が短いガベージコレクター。
+「2GBでも200GBでも停止時間が変わらない」というのが売りの、
+停止時間が短いガベージコレクターが追加された。
 
 ## 230: Microbenchmark Suite
 
