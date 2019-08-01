@@ -6,7 +6,7 @@
 
 ## 230: Microbenchmark Suite
 
-JMHがJDKに含められた。
+JDKにJMHが含められた。
 
 ## 325: Switch Expressions (Preview)
 
