@@ -34,6 +34,8 @@ ARM64bit用のPortとして、ふたつのソースコードがあったので�
 
 ## 341: Default CDS Archives
 
+`classes.jsa` が最初からJDKに含まれるようになり、デフォルトでCDSが使われるようになった。
+
 ## 344: Abortable Mixed Collections for G1
 
 ## 346: Promptly Return Unused Committed Memory from G1
