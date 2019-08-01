@@ -42,4 +42,4 @@ Mixed GCが停止可能になった。
 
 ## 346: Promptly Return Unused Committed Memory from G1
 
-アイドル状態になった時、Javaヒープメモリを自動的にOSに返すようになった。
+アイドル状態になった時、JavaヒープメモリをOSに返すようになった。
