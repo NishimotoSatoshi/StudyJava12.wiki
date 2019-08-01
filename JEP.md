@@ -38,4 +38,6 @@ ARM64bit用のPortとして、ふたつのソースコードがあったので�
 
 ## 344: Abortable Mixed Collections for G1
 
+Mixed GCが停止可能になった。
+
 ## 346: Promptly Return Unused Committed Memory from G1
