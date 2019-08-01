@@ -6,6 +6,8 @@
 
 ## 230: Microbenchmark Suite
 
+JMHというベンチマークフレームワークがJDKに含まれた模様。
+
 ## 325: Switch Expressions (Preview)
 
 [サンプルコード](https://github.com/NishimotoSatoshi/StudyJava12/blob/master/src/jp/co/opst/s029817/study/java12/jep/Jep325.java)
