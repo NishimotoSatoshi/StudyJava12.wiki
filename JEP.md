@@ -1,4 +1,4 @@
-オリジナルは[OpenJDK 12](https://openjdk.java.net/projects/jdk/12/)を参照すること。
+公式は[OpenJDK 12](https://openjdk.java.net/projects/jdk/12/)を参照。
 
 ## 189: Shenandoah: A Low-Pause-Time Garbage Collector (Experimental)
 
