@@ -1,4 +1,4 @@
-[OpenJDK 12](https://openjdk.java.net/projects/jdk/12/)
+オリジナルは[OpenJDK 12](https://openjdk.java.net/projects/jdk/12/)を参照すること。
 
 ## 189: Shenandoah: A Low-Pause-Time Garbage Collector (Experimental)
 
