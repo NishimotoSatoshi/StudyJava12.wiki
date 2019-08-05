@@ -12,8 +12,6 @@
 * Project
     * `JDK`
 * Type
-    * `JEP`
-    * `JEP Task`
     * `New Feature`
     * `Task`
 * Status
