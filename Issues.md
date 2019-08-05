@@ -122,6 +122,12 @@
 
 > Remove String::align
 
+String::alignの実装を行わない。
+
+文字列をマルチラインで解釈し、各行のインデント関係を維持したまま、
+可能な限りインデントスペースを削除するメソッドを実装する予定だったが、
+これを実装しないことにした。
+
 ## JDK-8215681
 
 > Remove compiler support for Raw String Literals from JDK 12
