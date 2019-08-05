@@ -1,199 +1,127 @@
-## JDK-8226776
+##JDK-8078541
 
-> Release Note: Epsilon GC Caused Excess Metaspace Resizing Safepoints
+> Create hotspot unit test docs page
 
-## JDK-8226777
+##JDK-8201652
 
-> Release Note: Shenandoah Accepts Arbitrarily Low Initial Heap Size
+> [TEST] rewrite com/sun/jdi serviceability shell tests to java version
 
-## JDK-8228466
+##JDK-8206986
 
-> Fix build on AIX and with Solaris Studio 12u4 in 12u after HarfBuzz 2.3.1 upgrade
+> Compiler support for Switch Expressions (Preview)
 
-## JDK-8228912
+##JDK-8207405
 
-> tools/javac/classreader/8171132/BadConstantValue.java failed with "did not see expected error"
+> Compiler Tree API support for Switch Expressions (Preview)
 
-## JDK-8228913
+##JDK-8207954
 
-> Better customization for Windows RC properties FileDescription and ProductName
+> Data for --release 11
 
-## JDK-8228914
+##JDK-8209418
 
-> Add configure options for Mac Bundle creation
+> Synchronize test/jdk/sanity/client/lib/jemmy with code-tools/jemmy/v2
 
-## JDK-8228915
+##JDK-8209494
 
-> JNI exception pending in PlainDatagramSocketImpl.c
+> Create a test for SwingSet3 InternalFrameDemo
 
-## JDK-8228916
+##JDK-8209499
 
-> JFR: recordings on 32-bit systems unreadable
+> Create test for SwingSet3 EditorPaneDemo
 
-## JDK-8228917
+##JDK-8209789
 
-> (zipfs) Cleanups in implementation classes of jdk.zipfs and tests
+> Synchronize test/jdk/sanity/client/lib/jemmy with code-tools/jemmy/v2
 
-## JDK-8228918
+##JDK-8209993
 
-> arm32: assertion in collectedHeap.cpp: attempt to clean empty array
+> Create a test for SwingSet3 ToolTipDemo
 
-## JDK-8228919
+##JDK-8210052
 
-> CodeCache::UnloadingScope needs to preserve and restore previous IsUnloadingBehavior
+> Enable testing for all the available look and feels in SwingSet3 demo tests
 
-## JDK-8228920
+##JDK-8210055
 
-> C2: Static field accesses in clinit can trigger deoptimizations
+> Enable different look and feel tests in SwingSet3 demo tests
 
-## JDK-8228921
+##JDK-8210056
 
-> Field::get and reflective member access not handling caller = null when invoked by JNI code with no java frames on stack
+> Enable different look and feel tests in SwingSet3 demo test TextFieldDemoTest
 
-## JDK-8228922
+##JDK-8210057
 
-> test/jdk/java/lang/reflect/exeCallerAccessTest/exeCallerAccessTest.c build fails after 8221530
+> Enable different look and feels in SwingSet3 demo test InternalFrameDemoTest
 
-## JDK-8228923
+##JDK-8210910
 
-> Build of test/jdk/java/lang/reflect/exeCallerAccessTest/exeCallerAccessTest.c still failing on Windows
+> Create test for FileChooserDemo
 
-## JDK-8228924
+##JDK-8210948
 
-> exeCallerAccessTest.c fails to build: control reaches end of non-void function
+> Doc changes in Jstack, Jmap and similar tools
 
-## JDK-8228925
+##JDK-8210994
 
-> get(null) on single-entry unmodifiable Map returns null instead of throwing NPE
+> Create test for SwingSet3 FrameDemo
 
-## JDK-8228926
+##JDK-8211160
 
-> hs_err should print more instructions in hex dump
+> Handle different look and feels in JInternalFrameOperator
 
-## JDK-8228927
+##JDK-8211443
 
-> x86_32 tests with UseSHA1Intrinsics SEGV due to garbled registers
+> Enable different look and feels in SwingSet3 demo test SplitPaneDemoTest
 
-## JDK-8228928
+##JDK-8212897
 
-> java/nio/file/attribute/BasicFileAttributeView/UnixSocketFile hangs when "nc" does not accept "-U"
+> Some improvements in the EditorPaneDemotest
 
-## JDK-8228929
+##JDK-8213147
 
-> Shenandoah: Move commonly used closures to separate files
+> Set up JDK edelivery, MOS and Escrow bundles creation process for jdk12
 
-## JDK-8228930
+##JDK-8213168
 
-> Print Shenandoah cset map addresses in hs_err
+> Enable different look and feel tests in SwingSet3 demo test FileChooserDemoTest
 
-## JDK-8228931
+##JDK-8213592
 
-> Shenandoah: SEGV on accessing cset bitmap for NULL ptr
+> Misaligned code in globals.hpp after 8211845
 
-## JDK-8228932
+##JDK-8214075
 
-> Shenandoah: Remove ShenandoahAlwaysTrueClosure, use AlwaysTrueClosure instead
+> [BACKOUT] 8214007: Fix sun.awt.nativedebug on X11 platforms
 
-## JDK-8228933
+##JDK-8214196
 
-> TEST_BUG: java/util/logging/LogManager/TestLoggerNames.java generates intermittent ClassCastException
+> Introduction
 
-## JDK-8228934
+##JDK-8214197
 
-> SunMSCAPI keys are not cleaned up
+> New Features
 
-## JDK-8228935
+##JDK-8214198
 
-> [i386] expand_exec_shield_cs_limit workaround is undefined code after JDK-8199717
+> Deprecated Features and Options
 
-## JDK-8228936
+##JDK-8214199
 
-> Remove T-Systems root CA certificate
+> Removed Features and Options
 
-## JDK-8228937
+##JDK-8214200
 
-> assert(java_lang_invoke_ResolvedMethodName::vmtarget(resolved_method()) == m()) failed: Should not change after link resolution
+> Other Notes
 
-## JDK-8228938
+##JDK-8214491
 
-> split-if update_uses accesses stale idom data
+> Upgrade to JLine 3.9.0
 
-## JDK-8228939
+##JDK-8215489
 
-> ConcurrentSkipListMap.clone() shares size variable between original and clone
+> Remove String::align
 
-## JDK-8228940
+##JDK-8215681
 
-> [javac] fails and exits with no error if a bad annotation processor provided
-
-## JDK-8228941
-
-> (zipfs) Performance regression when writing ZipFileSystem entries in parallel
-
-## JDK-8228942
-
-> Backout JDK-8219974 Restore static callsite resolution for the current class
-
-## JDK-8228943
-
-> Cleanups in cacerts tests
-
-## JDK-8228944
-
-> Shenandoah needs to acquire lock before CLDG::clear_claimed_marks
-
-## JDK-8228945
-
-> Build fails with --with-jvm-features=-jfr and --disable-precompiled-headers
-
-## JDK-8228946
-
-> Shenandoah breaks alignment with some HumongousThreshold values
-
-## JDK-8228947
-
-> Stabilize gc/shenandoah/TestStringDedupStress test
-
-## JDK-8228948
-
-> [TESTBUG] Disable JTReg Shenandoah tests when Graal is enabled
-
-## JDK-8228949
-
-> Shenandoah should allow arbitrarily low initial heap size
-
-## JDK-8228950
-
-> Shenandoah: overflows in calculations involving heap capacity
-
-## JDK-8228951
-
-> Shenandoah: Refactor and fix ObjArrayChunkedTask verification
-
-## JDK-8228952
-
-> jdk/nio/zipfs/ZipFSTester.java RuntimeException: CHECK_FAILED! (getAttribute.crc <entries20> failed 6af4413c vs 0 ...)
-
-## JDK-8228953
-
-> volatile long field corruption on x86_32
-
-## JDK-8228954
-
-> Performance regression in deserialization (4-6% in SPECjbb)
-
-## JDK-8228955
-
-> Shenandoah fails to build on Solaris x86_64
-
-## JDK-8228956
-
-> Remove two Comodo root CA certificates that are expiring
-
-## JDK-8228957
-
-> Remove two DocuSign root certificates that are expiring
-
-## JDK-8228958
-
-> Localized names for Japanese Era Reiwa in COMPAT provider
+> Remove compiler support for Raw String Literals from JDK 12
