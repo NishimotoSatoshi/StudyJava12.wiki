@@ -156,6 +156,9 @@
 > 以下の説明では、JDK 12への移行時に発生する可能性のある互換性の問題も識別しています。
 > JDK12でクローズされたCSRのリストについては、[JDK 12で承認されたCSR](https://bugs.openjdk.java.net/issues/?jql=project%20%3D%20JDK%20AND%20issuetype%20%3D%20CSR%20AND%20status%20%3D%20Closed%20AND%20resolution%20%3D%20Approved%20AND%20fixVersion%20%3D%20%2212%22)を参照してください。
 
+`Deprecated` アノテーションに `forRemoval` メンバーが追加された。省略時は `false`。
+`forRemoval = true` が指定された場合は、次のメジャーバージョンで削除されることを示す。
+
 ## JDK-8214199
 
 > Removed Features and Options
