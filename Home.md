@@ -18,6 +18,7 @@
     * `Task`
 * Status
     * `RESOLVED`
+    * `CLOSED`
 * Fix Version
     * `12` で始まるもの
 
