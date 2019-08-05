@@ -162,6 +162,15 @@
 ## JDK-8214199
 
 > Removed Features and Options
+>
+> この節では、Java SE 12およびJDK 12で削除されたAPI、機能、およびオプションについて説明します。
+> ここで説明しているAPIは、Oracle JDKに付属しているものです。
+> これには、Java SE 12プラットフォームの完全な実装と、Javaアプリケーションの開発、デバッグ、および監視をサポートするための追加のJava APIが含まれています。
+> Java SE 12およびJDK 12の重要な機能拡張および新機能に関する情報のもう1つの情報源は、[Java SE 12 (JSR 386)](http://cr.openjdk.java.net/~iris/se/12/latestSpec/)プラットフォーム仕様です。
+> これは、Java SE 11とJava SE 12の間で行われた仕様の変更を文書化したものです。
+> このドキュメントには、削除されたAPIとここで説明されていない機能の識別が含まれています。
+> 以下の説明では、JDK 12への移行時に発生する可能性のある互換性の問題も特定されている可能性があります。
+> JDK 12でクローズされたCSRのリストについては、[JDK 12に対して承認されたCSR](https://bugs.openjdk.java.net/issues/?jql=project%20%3D%20JDK%20AND%20issuetype%20%3D%20CSR%20AND%20status%20%3D%20Closed%20AND%20resolution%20%3D%20Approved%20AND%20fixVersion%20%3D%20%2212%22)を参照してください。
 
 ## JDK-8214200
 
