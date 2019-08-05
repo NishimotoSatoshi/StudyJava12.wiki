@@ -140,6 +140,21 @@
 ## JDK-8214198
 
 > Deprecated Features and Options
+>
+> Java SE 12およびJDK 12で廃止予定のAPI、機能、およびオプションに関する追加の情報源には、次のものがあります。
+> 
+> - [廃止予定のAPIページ (API仕様)](http://cr.openjdk.java.net/~iris/se/12/latestSpec/api/deprecated-list.html)は、Java SE 12で廃止予定のものも含め、廃止予定のすべてのAPIを識別します。
+> - [Java SE 12 (JSR 386) 仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/)では、Java SE 11とJava SE 12の間で行われた仕様への変更が文書化されています。
+> - [JEP 277: 強調された廃止予定](http://openjdk.java.net/jeps/277)は、非推奨ポリシーの詳細な説明を提供します。この文書に記載されている更新されたポリシーに注意する必要があります。
+> 
+> このリリースノートのページに記載されている項目だけでなく、それらのドキュメントの内容にも注意する必要があります。
+> 
+> 廃止予定のAPIの説明には、`forRemoval = true` および `forRemoval = false` という廃止予定の警告への参照が含まれる場合があります。
+> `forRemoval = true` というテキストは、廃止予定のAPIが次のメジャーリリースから削除される可能性があることを示しています。
+> `forRemoval = false` というテキストは、廃止予定のAPIは次のメジャーリリースから削除される予定はありませんが、将来のリリースで削除される可能性があることを示しています。
+> 
+> 以下の説明では、JDK 12への移行時に発生する可能性のある互換性の問題も識別しています。
+> JDK12でクローズされたCSRのリストについては、[JDK 12で承認されたCSR](https://bugs.openjdk.java.net/issues/?jql=project%20%3D%20JDK%20AND%20issuetype%20%3D%20CSR%20AND%20status%20%3D%20Closed%20AND%20resolution%20%3D%20Approved%20AND%20fixVersion%20%3D%20%2212%22)を参照してください。
 
 ## JDK-8214199
 
