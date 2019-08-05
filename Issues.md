@@ -133,6 +133,30 @@
 ## JDK-8214196
 
 > Introduction
+>
+> これらのノートでは、重要な変更、機能強化、削除されたAPIと機能、廃止予定のAPIと機能、およびJDK 12とJava SE 12に関するその他の情報について説明します。
+> 場合によっては、説明から、問題または変更に関する追加の詳細情報へのリンクが提供されます。
+> 
+> このページは、[Java SE 12 (JSR 386)](http://cr.openjdk.java.net/~iris/se/12/latestSpec/) プラットフォーム仕様に記載されている説明と重複していません。
+> すべての仕様が変更され、削除された、または廃止予定のAPIおよびここで説明されていない機能の識別も含まれる場合があります。
+> Java SE 12（JSR 386）仕様には、以下へのリンクがあります。
+> 
+> - **Annex 1:** 完全な [Java SE 12 API仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/api/index.html). 
+> - **Annex 2:** [アノテーション付きAPI仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/apidiffs/overview-summary.html) Java SE 11との正確な違いを示しています。これらの変更に関する有益な背景は、このリリースで承認された変更仕様要求のリストにあります。
+> - **Annex 3:** [Java12言語仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/java-se-12-annex-3.html) [Java仮想マシン仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/java-se-12-annex-3.html). Java SE 12 Editionsには、Java SE 11 Editions以降に行われたすべての修正と説明、および新機能の追加が含まれています。
+> 
+> このページに記載されている項目だけでなく、その文書の内容にも注意する必要があります。
+> 
+> このリリースノートページの説明には、JDK 12への移行時に発生する可能性のある互換性の問題も含まれています。
+> OpenJDKウィキの[互換性の種類](https://wiki.openjdk.java.net/display/csr/Kinds+of+Compatibility) ページでは、
+> これらの説明で使用されているJavaプログラムの3種類の潜在的な互換性の問題を特定しています。
+> 
+> - **ソース:** ソース互換性により、既存のソースコードをエラーなしでコンパイルすることができます。
+> - **バイナリ:** バイナリ互換性は、[Java言語仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/java-se-12-annex-3.html) で既存のクラスファイルをエラーなくリンクする機能を維持するものとして定義されています。
+> - **動作:** 動作互換性には、実行時に実行されるコードの意味が含まれます。
+> 
+> 互換性に関する一般的な情報については、JDK 12でクローズされたCSRのリストについては[JDK 12に対して承認されたCSR](https://bugs.openjdk.java.net/issues/?jql=project%20%3D%20JDK%20AND%20issuetype%20%3D%20CSR%20AND%20status%20%3D%20Closed%20AND%20resolution%20%3D%20Approved%20AND%20fixVersion%20%3D%20%2212%22)を、
+> OpenJDK wikiの[互換性 & 仕様レビュー (CSR)](https://wiki.openjdk.java.net/display/csr/Main)ページを参照してください。
 
 ## JDK-8214197
 
