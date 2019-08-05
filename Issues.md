@@ -139,7 +139,7 @@
 > 
 > このページは、[Java SE 12 (JSR 386)](http://cr.openjdk.java.net/~iris/se/12/latestSpec/) プラットフォーム仕様に記載されている説明と重複していません。
 > すべての仕様が変更され、削除された、または廃止予定のAPIおよびここで説明されていない機能の識別も含まれる場合があります。
-> Java SE 12（JSR 386）仕様には、以下へのリンクがあります。
+> Java SE 12 (JSR 386) 仕様には、以下へのリンクがあります。
 > 
 > - **Annex 1:** 完全な [Java SE 12 API仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/api/index.html). 
 > - **Annex 2:** [アノテーション付きAPI仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/apidiffs/overview-summary.html) Java SE 11との正確な違いを示しています。これらの変更に関する有益な背景は、このリリースで承認された変更仕様要求のリストにあります。
