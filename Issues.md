@@ -1,38 +1,10 @@
-## JDK-8046179
-
-> JEP 189: Shenandoah: A Low-Pause-Time Garbage Collector (Experimental)
-
-## JDK-8050952
-
-> JEP 230: Microbenchmark Suite
-
 ## JDK-8078541
 
 > Create hotspot unit test docs page
 
-## JDK-8190269
-
-> JEP 344: Abortable Mixed Collections for G1
-
-## JDK-8192963
-
-> JEP 325: Switch Expressions (Preview)
-
 ## JDK-8201652
 
 > [TEST] rewrite com/sun/jdi serviceability shell tests to java version
-
-## JDK-8203252
-
-> JEP 334: JVM Constants API
-
-## JDK-8204089
-
-> JEP 346: Promptly Return Unused Committed Memory from G1
-
-## JDK-8204247
-
-> JEP 341: Default CDS Archives
 
 ## JDK-8206986
 
@@ -45,14 +17,6 @@
 ## JDK-8207954
 
 > Data for --release 11
-
-## JDK-8209093
-
-> JEP 340: One AArch64 Port, Not Two
-
-## JDK-8209323
-
-> JEP-JDK-8209093: SQE Test Plan for One AArch64 Port, Not Two
 
 ## JDK-8209418
 
