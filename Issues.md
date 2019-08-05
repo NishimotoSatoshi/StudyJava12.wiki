@@ -125,3 +125,5 @@
 ## JDK-8215681
 
 > Remove compiler support for Raw String Literals from JDK 12
+
+Raw文字列リテラルはJava12ではサポートから除外された。
