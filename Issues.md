@@ -204,3 +204,5 @@
 ## JDK-8217425
 
 > MOS Upload set-up through Hudson for JDK 12
+>
+> JDK 12のMOSアップロード用のMOSアップロードツールにJDK 12を追加する必要がある。
