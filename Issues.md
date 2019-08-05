@@ -197,8 +197,9 @@
 ## JDK-8215681
 
 > Remove compiler support for Raw String Literals from JDK 12
-
-Raw文字列リテラルは、Java12ではサポートしない。
+>
+> JDK 12からJEP 326: Raw String Literals (Preview) が廃止されたため、
+> 仕様をサポートするためにjavacに導入されたコードを削除する必要があります。
 
 ## JDK-8217425
 
