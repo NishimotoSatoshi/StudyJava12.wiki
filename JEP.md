@@ -1,13 +1,19 @@
-## 189: Shenandoah: A Low-Pause-Time Garbage Collector (Experimental)
+## JEP 189
+
+"Shenandoah: A Low-Pause-Time Garbage Collector (Experimental)"
 
 「2GBでも200GBでも停止時間が変わらない」というのが売りの、
 停止時間が短いガベージコレクターが追加された。
 
-## 230: Microbenchmark Suite
+## JEP 230
+
+"Microbenchmark Suite"
 
 JDKにJMHが含められた。
 
-## 325: Switch Expressions (Preview)
+## JEP 325
+
+"Switch Expressions (Preview)"
 
 [サンプルコード](https://github.com/NishimotoSatoshi/StudyJava12/blob/master/src/jp/co/opst/s029817/study/java12/jep/Jep325.java)
 
@@ -23,22 +29,32 @@ Eclipseの場合は、プロジェクト・プロパティのJavaコンパイラ
 * 各ケースは完全に独立するので、`break` は記述しない。
 * 複数の値に対応するケースを記述する時は、`case` に複数の値をカンマで区切って列挙する。
 
-## 334: JVM Constants API
+## JEP 334
+
+"JVM Constants API"
 
 Java11で追加されたDynamic Class-File Constantsについて、それを扱うためのAPIが追加された。
 
-## 340: One AArch64 Port, Not Two
+## JEP 340
+
+"One AArch64 Port, Not Two"
 
 ARM64bit用のPortとして、ふたつのソースコードがあったので、ひとつにまとめられた。
 
-## 341: Default CDS Archives
+## JEP 341
+
+"Default CDS Archives"
 
 `classes.jsa` が最初からJDKに含まれるようになり、デフォルトでCDSが使われるようになった。
 
-## 344: Abortable Mixed Collections for G1
+## JEP 344
+
+"Abortable Mixed Collections for G1"
 
 Mixed GCが停止可能になった。
 
-## 346: Promptly Return Unused Committed Memory from G1
+## JEP 346
+
+"Promptly Return Unused Committed Memory from G1"
 
 アイドル状態になった時、JavaヒープメモリをOSに返すようになった。
