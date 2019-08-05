@@ -7,6 +7,12 @@
 
 ## [[JEP]]
 
-[OpenJDK 12](https://openjdk.java.net/projects/jdk/12/)に記載されているJEPを理解する。
+[OpenJDK 12](https://openjdk.java.net/projects/jdk/12/)に記載されているJEPを読む。
 
 ## [[API]]
+
+[JDK BUG SYSTEM](https://bugs.openjdk.java.net/)のIssuesから、以下の条件のものを読む。
+
+* Project: `JDK`
+* Status: `RESOLVED`
+* Fix Version: `12` で始まるもの
