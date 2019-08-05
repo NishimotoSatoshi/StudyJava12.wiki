@@ -9,7 +9,7 @@
 
 [OpenJDK 12](https://openjdk.java.net/projects/jdk/12/)に記載されているJEPを読む。
 
-## [[API]]
+## [[Issues]]
 
 [JDK BUG SYSTEM](https://bugs.openjdk.java.net/)のIssuesから、以下の条件のものを読む。
 
