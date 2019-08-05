@@ -9,9 +9,17 @@
 
 [JDK BUG SYSTEM](https://bugs.openjdk.java.net/)のIssuesから、以下の条件のものを読む。
 
-* Project: `JDK`
-* Status: `RESOLVED`
-* Fix Version: `12` で始まるもの
+* Project
+    * `JDK`
+* Type
+    * `JEP`
+    * `JEP Task`
+    * `New Feature`
+    * `Task`
+* Status
+    * `RESOLVED`
+* Fix Version
+    * `12` で始まるもの
 
 API仕様書は[Java® Platform, Standard Edition & Java Development Kit バージョン12 API仕様](https://docs.oracle.com/javase/jp/12/docs/api/index.html)を参照。
 
