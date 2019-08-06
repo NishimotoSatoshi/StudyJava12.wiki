@@ -143,6 +143,8 @@
 ## JDK-8213592
 
 > Misaligned code in globals.hpp after 8211845
+>
+> JDK-8211845: A new switch to control verbosity of hs-err filesはglobals.phpのコードの位置をずらしました。
 
 ## JDK-8214075
 
