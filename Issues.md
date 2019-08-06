@@ -282,6 +282,22 @@
 ## JDK-8213168
 
 > Enable different look and feel tests in SwingSet3 demo test FileChooserDemoTest
+>
+> さまざまなL&Fには複数の問題があります。
+> 
+> GTKおよびMotif L&F:
+> 
+> 1. JDK実装には2つのJListがあります。1つはフォルダーをリストし、2つ目はファイルをリストしますが、現在のJFileChooserOperator実装はこれを考慮していません。ファイルをリストするJListは1つだけです。
+> 2. 開くボタンのテキストは「OK」であり、「OPEN」ではありません。
+> 
+> Aqua、GTK、Motif L&F:
+> 
+> 1. [ホームに戻る]、[レベルを上げる]ボタン、リストビューおよび詳細ビューの機能は使用できません。
+> 
+> WindowsおよびWindows Classic L&F:
+> 
+> 1. [ホームに戻る]ボタンはありませんが、デスクトップに移動するためのトグルボタンがあります。 Windowsプラットフォームでは、[Go Home]ボタンは通常（メタルおよびnimbus L&Fで）デスクトップのみに移動します。
+> 2. リストビューと詳細ビューは、トグルボタンではなく、JDKのポップアップメニュー項目として実装されます。
 
 ## JDK-8213592
 
