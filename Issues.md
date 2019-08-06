@@ -159,6 +159,22 @@
 ## JDK-8210057
 
 > Enable different look and feels in SwingSet3 demo test InternalFrameDemoTest
+>
+> Motif L＆Fでは、以下の例外で失敗します:
+> 
+> ```
+> Error: 
+> "Wait for "JComponent with tool tip "Minimize"" subcomponent to be displayed (ComponentOperator.WaitComponentTimeout)" action has not been produced in 60008 milliseconds 
+> org.netbeans.jemmy.TimeoutExpiredException: Wait for "JComponent with tool tip "Minimize"" subcomponent to be displayed (ComponentOperator.WaitComponentTimeout) 
+> at org.netbeans.jemmy.Waiter.waitAction(Waiter.java:208) 
+> ```
+> 
+> Nimbus、Windows、およびWindows Classicでは、以下の例外で失敗します:
+> 
+> ```
+> org.netbeans.jemmy.TimeoutExpiredException: Wait "org.netbeans.jemmy.operators.Operator$$Lambda$13/1100767002@6d2a209c" state to be reached (ComponentOperator.WaitStateTimeout) 
+> at org.netbeans.jemmy.Waiter.waitAction(Waiter.java:208) 
+> ```
 
 ## JDK-8210910
 
