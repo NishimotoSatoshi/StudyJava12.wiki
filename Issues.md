@@ -256,6 +256,13 @@
 ## JDK-8211443
 
 > Enable different look and feels in SwingSet3 demo test SplitPaneDemoTest
+>
+> ```
+> test SplitPaneDemoTest.test("com.sun.java.swing.plaf.gtk.GTKLookAndFeel"): failure
+>
+> org.netbeans.jemmy.TimeoutExpiredException: Wait Any javax.swing.JButton loaded (ComponentOperator.WaitComponentTimeout)
+>     at org.netbeans.jemmy.Waiter.waitAction(Waiter.java:208)
+> ```
 
 ## JDK-8212897
 
