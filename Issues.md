@@ -274,6 +274,10 @@
 ## JDK-8213147
 
 > Set up JDK edelivery, MOS and Escrow bundles creation process for jdk12
+>
+> jdk12 b31用のjdk eDeliveryバンドル作成プロセスのセットアップ
+> https://java.se.oracle.com/artifactory/re-release-local/jdk/12
+> GAビルドはまだTBDです
 
 ## JDK-8213168
 
