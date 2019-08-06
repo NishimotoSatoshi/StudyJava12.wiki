@@ -267,6 +267,9 @@
 ## JDK-8212897
 
 > Some improvements in the EditorPaneDemotest
+>
+> 1. Nimbus L&Fでは、背景色は白ではありませんが、JEditorPaneでは、画像が利用できない場合は常に白の背景になります。そのため、ピクセルカラーチェックを背景色ではなく白に変更します。
+> 2. キャプチャされた画像にassertNotBlackチェックを追加します。そうでない場合、テストは画像全体も黒になります。
 
 ## JDK-8213147
 
