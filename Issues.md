@@ -116,6 +116,21 @@
 ## JDK-8210052
 
 > Enable testing for all the available look and feels in SwingSet3 demo tests
+>
+> 次のSwingSet3デモテストで、使用可能なすべてのルックアンドフィールのテストを有効にします:
+> 
+> * ButtonDemoScreenshotTest.java 
+> * ButtonDemoTest.java 
+> * ComboBoxDemoTest.java 
+> * ListDemoTest.java 
+> * OptionPaneDemoTest.java 
+> * ProgressBarDemoTest.java 
+> * ScrollPaneDemoTest.java 
+> * SpinnerDemoTest.java 
+> * TabbedPaneDemoTest.java 
+> * TableDemoTest.java 
+> * ToggleButtonDemoTest.java 
+> * TreeDemoTest.java
 
 ## JDK-8210055
 
