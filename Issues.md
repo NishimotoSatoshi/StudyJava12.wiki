@@ -87,6 +87,14 @@
 ## JDK-8209789
 
 > Synchronize test/jdk/sanity/client/lib/jemmy with code-tools/jemmy/v2
+>
+> [jdk/.../jemmy/src](http://hg.openjdk.java.net/jdk/jdk/file/tip/test/jdk/sanity/client/lib/jemmy/src)を
+> [code-tools/jemmy/v2/file/tip/src](http://hg.openjdk.java.net/code-tools/jemmy/v2/file/tip/src)と同期します。
+> 
+> これには、次の2つのタスクが含まれます。
+> 
+> * [CODETOOLS-7902288](https://bugs.openjdk.java.net/browse/CODETOOLS-7902288) : ComponentOperatorにwaitComponentLocationOnScreenを実装する
+> * [CODETOOLS-7902278](https://bugs.openjdk.java.net/browse/CODETOOLS-7902278) : JToolTipOperatorをjemmyで実装する。
 
 ## JDK-8209993
 
