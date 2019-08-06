@@ -112,7 +112,7 @@
 > このページに記載されている項目だけでなく、その文書の内容にも注意する必要があります。
 > 
 > このリリースノートページの説明には、JDK 12への移行時に発生する可能性のある互換性の問題も含まれています。
-> OpenJDKウィキの[互換性の種類](https://wiki.openjdk.java.net/display/csr/Kinds+of+Compatibility) ページでは、
+> OpenJDK wikiの[互換性の種類](https://wiki.openjdk.java.net/display/csr/Kinds+of+Compatibility) ページでは、
 > これらの説明で使用されているJavaプログラムの3種類の潜在的な互換性の問題を特定しています。
 > 
 > - **ソース:** ソース互換性により、既存のソースコードをエラーなしでコンパイルすることができます。
