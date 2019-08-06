@@ -8,6 +8,10 @@
 ## JDK-8201652
 
 > [TEST] rewrite com/sun/jdi serviceability shell tests to java version
+>
+> シェルテストはエラーが発生しやすく、デバッグが困難であることが知られています。
+> さらに、ほとんどの場合、シェルスクリプトパーツはあまり機能しないため、
+> Javaバージョンに書き換える必要があります。
 
 ## JDK-8206986
 
