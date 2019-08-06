@@ -35,6 +35,22 @@
 ## JDK-8209418
 
 > Synchronize test/jdk/sanity/client/lib/jemmy with code-tools/jemmy/v2
+>
+> [jdk/.../jemmy/src](http://hg.openjdk.java.net/jdk/jdk/file/tip/test/jdk/sanity/client/lib/jemmy/src)を
+> [code-tools/jemmy/v2/file/tip/src](http://hg.openjdk.java.net/code-tools/jemmy/v2/file/tip/src)と同期します。
+> 
+> これには、次の5つのタスクが含まれます。
+> 
+> * [CODETOOLS-7901960](https://bugs.openjdk.java.net/browse/CODETOOLS-7901960)
+>   * MacでJFileChooserOperator.selectFile(..)がNullPointerExceptionをスローする
+> * [CODETOOLS-7902172](https://bugs.openjdk.java.net/browse/CODETOOLS-7902172)
+>   * Jemmy v2の著作権ヘッダーにクラスパス例外はありません。コード
+> * [CODETOOLS-7902202](https://bugs.openjdk.java.net/browse/CODETOOLS-7902202)
+>   * [macosx] Jemmy JInternalFrameOperator：API OS Maximize()、demaximize()、iconify()がMac OSxでNullPointerExceptionで失敗する
+> * [CODETOOLS-7902260](https://bugs.openjdk.java.net/browse/CODETOOLS-7902260)
+>   * jemmyでプラットフォームクラスを使用してオペレーティングシステムをチェックする
+> * [CODETOOLS-7902156](https://bugs.openjdk.java.net/browse/CODETOOLS-7902156)
+>   * JEditorPaneOperatorでclickOnReference(reference) APIを実装します
 
 ## JDK-8209494
 
