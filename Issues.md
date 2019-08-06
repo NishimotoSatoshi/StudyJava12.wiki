@@ -16,6 +16,8 @@
 ## JDK-8206986
 
 > Compiler support for Switch Expressions (Preview)
+>
+> このタスクは、JEP 325: Switch Expressionsに必要なコード変更を扱います。
 
 ## JDK-8207405
 
