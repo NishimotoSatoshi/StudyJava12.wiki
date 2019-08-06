@@ -28,6 +28,9 @@
 ## JDK-8207954
 
 > Data for --release 11
+>
+> javacは--release 11をサポートする必要があります。
+> これは、NestHostおよびNestMembers属性のサポートと、JDK 11の新しい履歴データのサポートを追加することを意味します。
 
 ## JDK-8209418
 
