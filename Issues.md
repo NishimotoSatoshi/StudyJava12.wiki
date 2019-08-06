@@ -145,6 +145,16 @@
 ## JDK-8210056
 
 > Enable different look and feel tests in SwingSet3 demo test TextFieldDemoTest
+>
+> ```
+> FAILED: test("javax.swing.plaf.nimbus.NimbusLookAndFeel") 
+> org.netbeans.jemmy.TimeoutExpiredException: Wait "Passwords not to match" state to be reached (ComponentOperator.WaitStateTimeout) 
+> at org.netbeans.jemmy.Waiter.waitAction(Waiter.java:208) 
+> 
+> FAILED: test("com.sun.java.swing.plaf.motif.MotifLookAndFeel") 
+> org.netbeans.jemmy.TimeoutExpiredException: Wait "Passwords not to match" state to be reached (ComponentOperator.WaitStateTimeout) 
+> at org.netbeans.jemmy.Waiter.waitAction(Waiter.java:208) 
+> ```
 
 ## JDK-8210057
 
