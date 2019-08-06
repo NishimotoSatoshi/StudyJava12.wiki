@@ -22,6 +22,8 @@
 ## JDK-8207405
 
 > Compiler Tree API support for Switch Expressions (Preview)
+>
+> JEP 325: Switch Expressionsをサポートするには、javac Compiler Tree APIを強化する必要があります。
 
 ## JDK-8207954
 
