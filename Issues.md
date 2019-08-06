@@ -237,6 +237,21 @@
 ## JDK-8211160
 
 > Handle different look and feels in JInternalFrameOperator
+>
+> さまざまなL&Fには複数の問題があります。
+> Motif L&Fの場合:
+> 
+> * JInternalFrameには、ボタンを最小化および最大化するためのツールチップテキストがありません。
+> * 閉じるボタンはありません。
+> 
+> Nimbus、Motif、およびWindows Classic L&Fの場合:
+> 
+> * デスクトップアイコンを2回押して、以前の状態に復元する必要があります。
+> 
+> GTK L&F:
+> 
+> * デッドロックの問題があります
+> * 一部のコンストラクターの呼び出し中にClassCastExceptionがあります
 
 ## JDK-8211443
 
