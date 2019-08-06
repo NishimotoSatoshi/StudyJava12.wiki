@@ -93,8 +93,10 @@
 > 
 > これには、次の2つのタスクが含まれます。
 > 
-> * [CODETOOLS-7902288](https://bugs.openjdk.java.net/browse/CODETOOLS-7902288) : ComponentOperatorにwaitComponentLocationOnScreenを実装する
-> * [CODETOOLS-7902278](https://bugs.openjdk.java.net/browse/CODETOOLS-7902278) : JToolTipOperatorをjemmyで実装する。
+> * [CODETOOLS-7902288](https://bugs.openjdk.java.net/browse/CODETOOLS-7902288)
+>   * ComponentOperatorにwaitComponentLocationOnScreenを実装する
+> * [CODETOOLS-7902278](https://bugs.openjdk.java.net/browse/CODETOOLS-7902278)
+>   * JToolTipOperatorをjemmyで実装する。
 
 ## JDK-8209993
 
