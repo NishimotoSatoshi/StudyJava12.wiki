@@ -1,6 +1,9 @@
 ## JDK-8078541
 
 > Create hotspot unit test docs page
+>
+> ホットスポットで単体テストフレームワークを使用する方法については、ドキュメントを用意する必要があります。
+> openjdk wikiで。
 
 ## JDK-8201652
 
