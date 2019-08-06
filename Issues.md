@@ -278,6 +278,8 @@
 ## JDK-8214075
 
 > [BACKOUT] 8214007: Fix sun.awt.nativedebug on X11 platforms
+>
+> これにより、Solarisビルドが破損します。
 
 ## JDK-8214196
 
