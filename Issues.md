@@ -135,6 +135,12 @@
 ## JDK-8210055
 
 > Enable different look and feel tests in SwingSet3 demo tests
+>
+> 次のSwingSet3デモテストでさまざまなルックアンドフィールテストを有効にします:
+>
+> * DialogDemoTest.java 
+> * WindowDemoTest.java 
+> * SwingSet2DemoTest.java 
 
 ## JDK-8210056
 
