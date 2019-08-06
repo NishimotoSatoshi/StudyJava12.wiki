@@ -189,7 +189,7 @@
 
 > Remove String::align
 >
-> String::alignは、JDK 12からJEP 326を廃止することで必要なくなりました。
+> String::alignは、JDK 12からJEP 326: Raw String Literals (Preview) を廃止することで必要なくなりました。
 
 文字列をマルチラインで解釈し、各行のインデント関係を維持したまま、可能な限りインデントスペースを削除する、
 というメソッドが実装される予定だったが、中止された。
