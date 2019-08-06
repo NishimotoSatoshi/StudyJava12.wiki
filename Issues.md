@@ -105,9 +105,9 @@
 > すべての仕様が変更され、削除された、または廃止予定のAPIおよびここで説明されていない機能の識別も含まれる場合があります。
 > Java SE 12 (JSR 386) 仕様には、以下へのリンクがあります。
 > 
-> - **Annex 1:** 完全な [Java SE 12 API仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/api/index.html). 
+> - **Annex 1:** 完全な [Java SE 12 API仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/api/index.html)。
 > - **Annex 2:** [アノテーション付きAPI仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/apidiffs/overview-summary.html) Java SE 11との正確な違いを示しています。これらの変更に関する有益な背景は、このリリースで承認された変更仕様要求のリストにあります。
-> - **Annex 3:** [Java12言語仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/java-se-12-annex-3.html) [Java仮想マシン仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/java-se-12-annex-3.html). Java SE 12 Editionsには、Java SE 11 Editions以降に行われたすべての修正と説明、および新機能の追加が含まれています。
+> - **Annex 3:** [Java12言語仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/java-se-12-annex-3.html)、[Java仮想マシン仕様](http://cr.openjdk.java.net/~iris/se/12/latestSpec/java-se-12-annex-3.html)。Java SE 12 Editionsには、Java SE 11 Editions以降に行われたすべての修正と説明、および新機能の追加が含まれています。
 > 
 > このページに記載されている項目だけでなく、その文書の内容にも注意する必要があります。
 > 
