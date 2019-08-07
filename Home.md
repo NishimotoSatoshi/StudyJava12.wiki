@@ -13,7 +13,7 @@
 
 [JDK BUG SYSTEM](https://bugs.openjdk.java.net/)のIssuesから、以下の条件のものを読む。
 
-### [[Issues/CSR]]
+### [[CSR|Issues CSR]]
 
 * Project
     * `JDK`
@@ -24,7 +24,7 @@
 * Fix Version
     * `12`
 
-### [[Issues Task]]
+### [[Task|Issues Task]]
 
 * Project
     * `JDK`
