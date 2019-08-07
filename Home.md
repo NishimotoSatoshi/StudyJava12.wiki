@@ -9,16 +9,28 @@
 
 [JDK BUG SYSTEM](https://bugs.openjdk.java.net/)のIssuesから、以下の条件のものを読む。
 
+### [[Issues/CSR]]
+
 * Project
     * `JDK`
 * Type
-    * `New Feature`
+    * `CSR`
+* Resolution
+    * `Approved`
+* Fix Version
+    * `12`
+
+### [[Issues/Task]]
+
+* Project
+    * `JDK`
+* Type
     * `Task`
 * Status
     * `RESOLVED`
     * `CLOSED`
 * Fix Version
-    * `12` で始まるもの
+    * `12`
 
 API仕様書は[Java® Platform, Standard Edition & Java Development Kit バージョン12 API仕様](https://docs.oracle.com/javase/jp/12/docs/api/index.html)を参照。
 
