@@ -20,7 +20,7 @@
 * Fix Version
     * `12`
 
-### [[Issues/Task]]
+### [[Issues Task]]
 
 * Project
     * `JDK`
