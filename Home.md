@@ -5,7 +5,7 @@
 学習には **OpenJDK 12 GA (build 12+33) Windows** を使用。
 [Archived OpenJDK General-Availability Releases](https://jdk.java.net/archive/)からダウンロードできる。
 
-## [[Issues]]
+## Issues
 
 [JDK BUG SYSTEM](https://bugs.openjdk.java.net/)のIssuesから、以下の条件のものを読む。
 
