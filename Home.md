@@ -13,6 +13,8 @@
 
 [JDK BUG SYSTEM](https://bugs.openjdk.java.net/)のIssuesから、以下の条件のものを読む。
 
+なお、API仕様書は[Java® Platform, Standard Edition & Java Development Kit バージョン12 API仕様](https://docs.oracle.com/javase/jp/12/docs/api/index.html)を参照。
+
 ### [[CSR|Issues CSR]]
 
 * Project
@@ -35,5 +37,3 @@
     * `CLOSED`
 * Fix Version
     * `12`
-
-API仕様書は[Java® Platform, Standard Edition & Java Development Kit バージョン12 API仕様](https://docs.oracle.com/javase/jp/12/docs/api/index.html)を参照。
