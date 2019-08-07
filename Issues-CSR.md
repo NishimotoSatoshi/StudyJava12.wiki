@@ -2,6 +2,12 @@
 
 > Compact Number Formatting support
 
+[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava12/blob/master/src/jp/co/opst/s029817/study/java12/issue/Jdk8188147.java)
+
+10の3乗から10の12乗までの数を、ロケールに合わせて短縮する。
+短縮には `LONG` と `SHORT` が存在するが、日本語の場合は違いがない。
+また、日本語の場合、「千」が使用されない。
+
 ## JDK-8192975
 
 > Add an SPI to allow custom DNS resolution of LDAP endpoints
