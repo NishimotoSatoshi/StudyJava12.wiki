@@ -20,6 +20,10 @@
 
 > String::align, String::indent
 
+JEP 326: Raw String Literals (Preview) によって追加されたメソッド。
+しかし String::align は JDK-8215489: Remove String::align によって廃止され、
+String::indent のみ追加された。
+
 ## JDK-8200460
 
 > Add javadoc command-line option to fail on warnings
