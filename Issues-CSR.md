@@ -124,7 +124,7 @@ Raw String Literals のプレビュー実装が承認されたが、Java 12で�
 
 > Compiler support for Switch Expressions (Preview)
 
-switch式がプレビュー実装された。
+switch式がプレビュー実装された。詳細は[[JEP#jep-325]]を参照。
 
 ## JDK-8207268
 
