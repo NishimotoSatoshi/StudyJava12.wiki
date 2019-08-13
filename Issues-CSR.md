@@ -20,6 +20,8 @@
 
 > String::align, String::indent
 
+[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava12/blob/master/src/jp/co/opst/s029817/study/java12/issue/Jdk8200435.java)
+
 JEP 326: Raw String Literals (Preview) によって追加されたメソッド。
 しかし String::align は JDK-8215489: Remove String::align によって廃止され、
 String::indent のみ追加された。
