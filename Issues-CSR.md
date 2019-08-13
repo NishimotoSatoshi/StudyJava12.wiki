@@ -124,6 +124,8 @@ Raw String Literals のプレビュー実装が承認されたが、Java 12で�
 
 > Compiler support for Switch Expressions (Preview)
 
+switch式がプレビュー実装された。
+
 ## JDK-8207268
 
 > Expire/remove the UseAppCDS option in JDK 12
