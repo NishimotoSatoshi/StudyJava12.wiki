@@ -39,6 +39,10 @@ String::indent は、文字列をマルチラインで解釈し、行先頭に�
 
 > (fs) New Files.mismatch method for comparing files
 
+[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava12/blob/master/src/jp/co/opst/s029817/study/java12/issue/Jdk8202302.java)
+
+2つのファイルの内容を比較し、最初に差異のあった個所のバイト数を求めるユーティリティが追加された。
+
 ## JDK-8202590
 
 > Customizing the generation of a PKCS12 keystore
