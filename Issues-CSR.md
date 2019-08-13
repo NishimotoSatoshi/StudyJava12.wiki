@@ -114,6 +114,8 @@ second(first("abc"))
 
 > Compiler support for Raw String Literals (Preview)
 
+Raw String Literals のプレビュー実装が承認されたが、Java 12では見送られた。
+
 ## JDK-8207181
 
 > MethodHandleProxies.asInterfaceInstance does not support default methods
