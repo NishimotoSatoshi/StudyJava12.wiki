@@ -23,10 +23,10 @@
 [サンプルコード](https://github.com/NishimotoSatoshi/StudyJava12/blob/master/src/jp/co/opst/s029817/study/java12/issue/Jdk8200435.java)
 
 JEP 326: Raw String Literals (Preview) によって追加されたメソッド。
-しかし String::align は JDK-8215489: Remove String::align によって廃止され、
-String::indent のみ追加された。
+しかし、`String::align` は JDK-8215489: Remove String::align によって廃止され、
+`String::indent` のみ追加された。
 
-String::indent は、文字列をマルチラインで解釈し、行先頭に空白を追加・削除する。
+`String::indent` は、文字列をマルチラインで解釈し、行先頭に空白を追加・削除する。
 削除する場合、タブも空白とみなすが、空白に展開はせず、1文字として削除する。
 なお、マルチラインの解釈は `\r\n` `\n` ともに対応するが、
 処理後の文字列は `\n` に統一される。
@@ -185,6 +185,12 @@ switch式がプレビュー実装された。詳細は[[JEP 325|JEP#jep-325]]を
 ## JDK-8209685
 
 > Create Collector which merges results of two other collectors
+
+[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava12/blob/master/src/jp/co/opst/s029817/study/java12/issue/Jdk8209685.java)
+
+`Collectors::teeing` が追加された。
+これを用いると、1つのストリームを、2つの異なるコレクターでそれぞれ集計し、
+その結果を合わせることができる。
 
 ## JDK-8209857
 
