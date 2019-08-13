@@ -59,6 +59,25 @@ String::indent は、文字列をマルチラインで解釈し、行先頭に�
 
 > String::transform
 
+[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava12/blob/master/src/jp/co/opst/s029817/study/java12/issue/Jdk8203703.java)
+
+String に、引数に指定された関数を自分自身に適用する、というメソッドが追加された。
+
+これを使用すれば、例えば文字列に複数のメソッドを適用するという場合、従来であれば、
+
+```java
+second(first("abc"))
+```
+
+と記述するところを、
+
+```java
+"abc".transform(this::first).transform(this::second)
+```
+
+と記述することもできる。
+これによって、メソッドの入れ後を展開し、適用する順番に記述することが可能になった。
+
 ## JDK-8204192
 
 > ChaCha20 and Poly1305 Cipher Suites
