@@ -23,6 +23,8 @@
     * `JDK`
 * Type
     * `CSR`
+* Status
+    * `CLOSED`
 * Resolution
     * `Approved`
 * Fix Version
