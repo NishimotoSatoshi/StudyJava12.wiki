@@ -2,8 +2,8 @@
 
 ## JDK
 
-学習には **OpenJDK 12 GA (build 12+33) Windows** を使用。
-[Archived OpenJDK General-Availability Releases](https://jdk.java.net/archive/)からダウンロードできる。
+学習には **OpenJDK JDK 12.0.2 GA (build 12.0.2+10) Windows** を使用。
+[JDK 12.0.2 GA Release - OpenJDK](https://jdk.java.net/12/)からダウンロードできる。
 
 ## [[JEP]]
 
