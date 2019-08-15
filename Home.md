@@ -32,7 +32,7 @@
 
 ### [[Task|Issues Task]]
 
-[本条件に合致するIssueをJDK BUG SYSTEMで検索](https://bugs.openjdk.java.net/browse/?jql=project%20%3D%20JDK%20AND%20issuetype%20%3D%20Task%20AND%20status%20in%20(Resolved%2C%20Closed)%20AND%20fixVersion%20%3D%20%2212%22)
+[本条件に合致するIssueをJDK BUG SYSTEMで検索](https://bugs.openjdk.java.net/issues/?jql=project%20%3D%20JDK%20AND%20issuetype%20%3D%20Task%20AND%20status%20in%20(Resolved%2C%20Closed)%20AND%20fixVersion%20%3D%20%2212%22)
 
 * Project
     * `JDK`
