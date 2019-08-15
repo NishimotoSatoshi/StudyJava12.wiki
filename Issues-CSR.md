@@ -248,6 +248,9 @@ switch式がプレビュー実装された。詳細は[[JEP 325|JEP#jep-325]]を
 
 > DateTimeFormatterBuilder's appendInstant() method should parse any offset provided in the input
 
+`DateTimeFormatter.ISO_INSTANT` が、
+ISO-8601のオフセット指定 (ex. `"2019-08-15T14:20:30+09:00"`)をパースできなかった問題が解決された。
+
 ## JDK-8211739
 
 > Square character support for the Japanese new era
