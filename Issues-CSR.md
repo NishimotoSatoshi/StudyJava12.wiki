@@ -433,6 +433,9 @@ ISO-8601のオフセット指定 (ex. `"2019-08-15T14:20:30+09:00"`)をパース
 
 > Remove compiler support for Raw String Literals from JDK 12
 
+Raw文字列リテラルはJDK 12からは廃止されるので、
+Javaコンパイラーに導入されたコードを削除する。
+
 ## JDK-8215719
 
 > G1PeriodicGCSystemLoadThreshold should be a double
