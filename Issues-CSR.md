@@ -421,6 +421,8 @@ ISO-8601のオフセット指定 (ex. `"2019-08-15T14:20:30+09:00"`)をパース
 
 > Remove String::align
 
+JEP 326：Raw String Literals (preview) の廃止により、String::alignは不要になった。
+
 ## JDK-8215499
 
 > String::indent inconsistency with blank lines
