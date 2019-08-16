@@ -409,6 +409,10 @@ ISO-8601のオフセット指定 (ex. `"2019-08-15T14:20:30+09:00"`)をパース
 
 > Provide a simple hexdump facility for binary data
 
+バイナリーデータを16進ダンプ表示する為の `java.util.HexFormat` が実装される。
+現在は Enhancement JDK-8170769: Provide a simple hexdump facility for binary data の待ちになっているが、
+修正バージョンは tbd_major になっている。
+
 ## JDK-8215153
 
 > String::transform spec clarification
