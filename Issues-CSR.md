@@ -285,6 +285,8 @@ ISO-8601のオフセット指定 (ex. `"2019-08-15T14:20:30+09:00"`)をパース
 
 > Unicode 11.0.0
 
+`java.lang.Character` にUnicode 11.0.0が適用された。
+
 ## JDK-8212188
 
 > Copy Java XML Digital Signature API Specification into java.xml.crypto javadocs
