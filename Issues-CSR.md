@@ -106,6 +106,8 @@ second(first("abc"))
 
 > Remove javac support for 6/1.6 source and target values
 
+6 / 1.6ソースおよびターゲット値のjavacサポートを削除。
+
 ## JDK-8206878
 
 > Deprecate constructors of 7-era visitors
